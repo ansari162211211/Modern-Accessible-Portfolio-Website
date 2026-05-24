@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0c1732" />
+    <meta name="robots" content="index,follow" />
+    <meta
+      name="description"
+      content="Contact Thamimun Ansari through this accessible form."
+    />
+    <meta name="keywords" content="Contact, portfolio, email, message" />
+    <meta name="author" content="Thamimun Ansari" />
+    <link rel="canonical" href="https://example.com/contact.html" />
+    <title>Contact | Thamimun Ansari Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="page-header" role="banner">
+      <div class="brand">
+        <p class="eyebrow">Contact</p>
+        <h1>Let's connect</h1>
+      </div>
+
+      <nav aria-label="Primary" class="primary-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" aria-labelledby="contact-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Reach out</p>
+          <h2 id="contact-title">Send a message</h2>
+          <p class="hero-text">
+            Use the form below to share your project idea, ask questions, or
+            request collaboration.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact-grid" aria-labelledby="form-title">
+        <div class="contact-panel">
+          <h2 id="form-title">Accessible contact form</h2>
+          <p>
+            All fields are keyboard navigable, labeled clearly, and optimized
+            for screen readers.
+          </p>
+          <form class="contact-form" aria-label="Contact form" novalidate>
+            <fieldset>
+              <legend class="sr-only">Contact form fields</legend>
+
+              <label for="name">Full Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                required
+                aria-required="true"
+              />
+
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+                aria-required="true"
+              />
+
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Tell me about your project"
+                required
+                aria-required="true"
+              ></textarea>
+            </fieldset>
+
+            <button type="submit" class="button button-primary">
+              Send Message
+            </button>
+          </form>
+        </div>
+
+        <aside class="info-panel" aria-labelledby="contact-info-title">
+          <h3 id="contact-info-title">Need details?</h3>
+          <p>
+            Prefer email instead? Use
+            <a href="mailto:hello@example.com">hello@example.com</a> to reach me
+            directly.
+          </p>
+          <p>All messages are welcome, and I will reply as soon as possible.</p>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <p>&copy; 2026 Thamimun Ansari. Designed for easy reading and use.</p>
+    </footer>
+  </body>
+</html>
